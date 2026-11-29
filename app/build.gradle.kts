@@ -52,7 +52,6 @@ android {
         }
         release {
             isMinifyEnabled = true
-            // Never shrink resources: the watch face renderer loads them by name at runtime.
             isShrinkResources = false
             signingConfig = if (hasReleaseKey) signingConfigs.getByName("release")
                             else signingConfigs.getByName("debug")
