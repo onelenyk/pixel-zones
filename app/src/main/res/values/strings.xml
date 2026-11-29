@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="watch_face_name">Pixel Zones</string>
+    <string name="accent_label">Accent colour</string>
+    <string name="accent_blue">Pixel blue</string>
+    <string name="accent_sunset">Sunset</string>
+    <string name="accent_mint">Mint</string>
+    <string name="accent_rose">Rose</string>
+    <string name="flavor_blue">Blue</string>
+    <string name="flavor_sunset">Sunset</string>
+    <string name="flavor_mint">Mint</string>
+</resources>

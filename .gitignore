@@ -1,0 +1,8 @@
+build/
+.gradle/
+local.properties
+tools/out/
+tools/__pycache__/
+tools/wff-validator.jar
+release.keystore
+keystore.properties
